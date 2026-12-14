@@ -1,6 +1,6 @@
 # Line Number Checker API — official examples | CheckNumber
 
-This repository documents the CheckNumber Line Number Checker API integration contract using facts from the expansion manifest.
+The CheckNumber Line Number Checker API processes uploaded files asynchronously. This guide covers Number Checker, Profile Checker. Use the tables below to compare upload limits, billing minimums and exported columns.
 
 - Product page: https://checknumber.ai/products/line
 - API base URL: `https://api.checknumber.ai`
